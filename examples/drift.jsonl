@@ -1,0 +1,4 @@
+{"email":"a@example.invalid","issue":"wifi","minutes":9,"notes":"synthetic-a"}
+{"email":"b@example.invalid","issue":"print","minutes":10,"notes":"synthetic-b"}
+{"email":"c@example.invalid","issue":"wifi","minutes":39,"notes":"synthetic-c"}
+{"email":"d@example.invalid","issue":"wifi","minutes":"3","notes":"synthetic-d"}

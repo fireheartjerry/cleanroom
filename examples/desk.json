@@ -1,0 +1,6 @@
+{
+  "email":"text",
+  "issue":{"enum":["print","wifi"]},
+  "minutes":{"integer":[0,39]},
+  "notes":"text"
+}

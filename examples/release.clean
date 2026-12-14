@@ -1,0 +1,3 @@
+emit issue as topic
+bucket minutes by 10 as wait
+limit 8
